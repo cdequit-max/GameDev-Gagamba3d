@@ -9,7 +9,7 @@ namespace Project.EditorTools
 {
     public static class BuildGameTool
     {
-        private const string MainScenePath = "Assets/Skyden_Games/Low Poly Environment/Scenes/Level Design.unity";
+        private const string MainScenePath = "Assets/Scenes/Gagamba3D.unity";
         private const string OutputFolder = "Build/GagambaFight3D";
         private const string ExeName = "GagambaFight3D.exe";
 
